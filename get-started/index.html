@@ -415,7 +415,6 @@
     .lp-actions { display: flex; flex-direction: column; gap: 12px; max-width: 420px; margin: 0 auto; }
     .lp-actions a { display: flex; align-items: center; justify-content: center; min-height: 52px; font-size: 1.05rem; text-align: center; }
     .lp-actions .cta { padding: 12px 20px; }
-    .lp-placeholder { display: block; color: var(--muted); font-size: 0.82rem; margin-top: -4px; text-align: center; }
     .lp-jump { display: inline-block; margin-top: 18px; font-weight: 700; }
     .lp-section { padding-top: 36px; padding-bottom: 36px; }
     .lp-form-wrap { max-width: 620px; margin: 0 auto; }
@@ -451,9 +450,7 @@
     <div class="lp-actions">
       <a class="cta" href="#demo">Try the live demo</a>
       <a class="btn-call" href="tel:+15615686032">Call our office: (561) 568-6032</a>
-      <!-- TODO: Roy's booking URL. S4 placeholder: replace href="#tell-us" with Roy's Google Calendar appointment page URL and add target="_blank" rel="noopener". The click fires BookCallClick (not Lead) either way. Do not use a personal calendar. -->
-      <a class="btn-secondary" href="#tell-us" data-book-call>Book a call</a>
-      <span class="lp-placeholder">Online booking is being set up. For now this opens the short form below, and we&rsquo;ll set a time with you.</span>
+      <a class="btn-secondary" href="https://calendar.app.google/SwD1DwyrZCaCXQoZ7" target="_blank" rel="noopener" data-book-call>Book a 15-minute call</a>
     </div>
     <a class="lp-jump" href="#tell-us">Tell us about your business &darr;</a>
     <p class="hero-247">Our AI receptionist answers overflow and after-hours calls. Our team follows up during business hours.</p>
@@ -679,11 +676,6 @@
           clearTimeout(timer); fallback(t.failed);
         }).then(function () { busy = false; btn.disabled = false; btn.textContent = label; });
       });
-      /* Placeholder "Book a call" (S4): until Roy's booking URL arrives it opens the short form. */
-      var book = document.querySelector('[data-book-call]');
-      if (book && book.getAttribute('href') === '#tell-us') {
-        book.addEventListener('click', function () { setTimeout(function () { try { form.elements['name'].focus({ preventScroll: true }); } catch (e) {} }, 300); });
-      }
     })();
   </script>
 </body>

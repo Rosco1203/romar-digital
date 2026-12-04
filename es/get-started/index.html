@@ -415,7 +415,6 @@
     .lp-actions { display: flex; flex-direction: column; gap: 12px; max-width: 420px; margin: 0 auto; }
     .lp-actions a { display: flex; align-items: center; justify-content: center; min-height: 52px; font-size: 1.05rem; text-align: center; }
     .lp-actions .cta { padding: 12px 20px; }
-    .lp-placeholder { display: block; color: var(--muted); font-size: 0.82rem; margin-top: -4px; text-align: center; }
     .lp-jump { display: inline-block; margin-top: 18px; font-weight: 700; }
     .lp-section { padding-top: 36px; padding-bottom: 36px; }
     .lp-form-wrap { max-width: 620px; margin: 0 auto; }
@@ -451,9 +450,7 @@
     <div class="lp-actions">
       <a class="cta" href="#demo">Pruebe la demostración en vivo</a> <!-- REVISAR: Marlene -->
       <a class="btn-call" href="tel:+15615686032">Llame a nuestra oficina: (561) 568-6032</a> <!-- REVISAR: Marlene -->
-      <!-- TODO: Roy's booking URL. S4 placeholder: replace href="#tell-us" with Roy's Google Calendar appointment page URL and add target="_blank" rel="noopener". The click fires BookCallClick (not Lead) either way. Do not use a personal calendar. -->
-      <a class="btn-secondary" href="#tell-us" data-book-call>Reserve una llamada</a> <!-- REVISAR: Marlene -->
-      <span class="lp-placeholder">Estamos preparando la reserva en línea. Por ahora, este botón abre el formulario corto de abajo y acordaremos una hora con usted.</span> <!-- REVISAR: Marlene -->
+      <a class="btn-secondary" href="https://calendar.app.google/SwD1DwyrZCaCXQoZ7" target="_blank" rel="noopener" data-book-call>Agende una llamada de 15 minutos</a> <!-- REVISAR: Marlene -->
     </div>
     <a class="lp-jump" href="#tell-us">Cuéntenos sobre su negocio &darr;</a> <!-- REVISAR: Marlene -->
     <p class="hero-247">Nuestra recepcionista de IA contesta las llamadas de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</p> <!-- REVISAR: Marlene -->
@@ -681,11 +678,6 @@
           clearTimeout(timer); fallback(t.failed);
         }).then(function () { busy = false; btn.disabled = false; btn.textContent = label; });
       });
-      /* Placeholder "Book a call" (S4): until Roy's booking URL arrives it opens the short form. */
-      var book = document.querySelector('[data-book-call]');
-      if (book && book.getAttribute('href') === '#tell-us') {
-        book.addEventListener('click', function () { setTimeout(function () { try { form.elements['name'].focus({ preventScroll: true }); } catch (e) {} }, 300); });
-      }
     })();
   </script>
 </body>
