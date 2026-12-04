@@ -30,7 +30,7 @@
   <!-- End Meta Pixel Code -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RoMar Digital — Crecimiento digital para negocios modernos</title>
-  <meta name="description" content="RoMar Digital ayuda a negocios de servicios locales con recepcionista de voz con IA en inglés o español, sitios web y chatbots de IA que convierten llamadas y visitas en trabajos agendados.">
+  <meta name="description" content="RoMar Digital ayuda a negocios de servicios locales con recepcionista de voz con IA en inglés o español, sitios web y chatbots de IA que convierten llamadas y visitas en citas agendadas.">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
@@ -322,7 +322,7 @@
     footer a { color: var(--muted); }
     footer a:hover { color: var(--text); }
     .footer-contact span { white-space: nowrap; }
-    /* --- Call day or night CTA (AI receptionist line) --- */
+    /* --- Header and hero call buttons (office line); AI receptionist demo line is labeled as a demo --- */
     .cta-call { background: var(--gold); color: #0b1220; padding: 8px 14px; border-radius: 10px; font-weight: 700; font-size: 0.9rem; white-space: nowrap; }
     .cta-call:hover { opacity: 0.92; text-decoration: none; }
     .cta-call .cc-num { display: none; }
@@ -332,7 +332,7 @@
     .footer-247 a { color: var(--text); font-weight: 700; }
     .footer-247-note { color: var(--muted); }
     .contact-lines .note-247 { display: block; font-weight: 400; font-size: 0.85rem; color: var(--muted); }
-    /* Small screens: the header keeps Call day or night and the language toggle; Contact us stays in the hero and the page. */
+    /* Small screens: the header keeps the office call button and the language toggle; Contact us stays in the hero and the page. */
     @media (max-width: 520px) { header .nav-right .cta { display: none; } .cta-call { padding: 8px 10px; font-size: 0.85rem; } }
     /* --- Language toggle --- */
     .nav-right { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
@@ -348,7 +348,7 @@
       .lang-toggle { padding: 7px 10px; font-size: 0.85rem; }
       .nav-right .cta { padding: 8px 12px; font-size: 0.9rem; }
     }
-    /* Longer "Llame de día o de noche" label: keep the header on one line on phones. */
+    /* Longer Spanish office-call label: keep the header on one line on phones. */
     @media (max-width: 420px) {
       nav { padding: 10px 8px; gap: 6px; }
       .logo img { height: 42px; width: auto; }
@@ -383,7 +383,7 @@
       </div>
       <div class="nav-right">
         <a class="lang-toggle" href="../" hreflang="en" lang="en" aria-label="Switch to English" data-lang-toggle>English</a>
-        <a class="cta-call" href="tel:+17542903402" aria-label="Llame de día o de noche al (754) 290-3402">Llame de día o de noche<span class="cc-num">: (754) 290-3402</span></a> <!-- REVISAR: Marlene -->
+        <a class="cta-call" href="tel:+15615686032" aria-label="Llame a nuestra oficina al (561) 568-6032">Llame a nuestra oficina<span class="cc-num">: (561) 568-6032</span></a>
         <a class="cta" href="#contact">Comenzar</a>
       </div>
     </nav>
@@ -396,9 +396,10 @@
       <a class="cta" href="#plans">Ver planes y precios</a>
       <a class="btn-secondary" href="#services">Explorar servicios</a>
       <a class="btn-secondary" href="#contact">Contáctenos</a>
-      <a class="btn-call" href="tel:+17542903402">Llámenos de día o de noche: (754) 290-3402</a> <!-- REVISAR: Marlene -->
+      <a class="btn-call" href="tel:+15615686032">Llame a nuestra oficina: (561) 568-6032</a>
+      <a class="btn-secondary" href="tel:+17542903402">Escuche nuestra recepcionista de IA (demostración): (754) 290-3402</a>
     </div>
-    <p class="hero-247">Nuestra recepcionista de IA contesta sus llamadas de día o de noche, incluidas las de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</p> <!-- REVISAR: Marlene -->
+    <p class="hero-247">Nuestra recepcionista de IA contesta las llamadas de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</p>
   </section>
 
   <section id="who-we-help">
@@ -438,7 +439,7 @@
             <li><a href="#chatbots">Chatbots</a></li>
             <li><a href="#services">Marketing en redes sociales</a></li>
         </ul>
-        <p class="who-why">Una llamada perdida es un trabajo perdido. Una recepcionista con IA contesta fuera de horario, agenda o transfiere las solicitudes urgentes, y un sitio web con chatbot convierte visitantes en trabajos agendados.</p>
+        <p class="who-why">Una llamada perdida es un trabajo perdido. Una recepcionista con IA contesta fuera de horario, agenda o transfiere las solicitudes urgentes, y un sitio web con chatbot convierte visitantes en citas agendadas en su Google Calendar.</p>
         <div class="who-demo">
           <p>Pruebe una demostración en vivo hecha para estos oficios:</p>
           <div class="demo-links">
@@ -523,25 +524,21 @@
         </div>
       </div>
     </div>
-    <p class="who-note">¿No ve su tipo de negocio? Con gusto conversamos. <a href="#contact">Contáctenos</a> o llame de día o de noche al <a href="tel:+17542903402">(754) 290-3402</a>.</p> <!-- REVISAR: Marlene -->
+    <p class="who-note">¿No ve su tipo de negocio? Con gusto conversamos. <a href="#contact">Contáctenos</a>, o escuche nuestra recepcionista de IA (demostración) al <a href="tel:+17542903402">(754) 290-3402</a>.</p>
   </section>
 
   <div class="demo-callout" id="demo">
     <div class="demo-box">
       <div>
         <div class="eyebrow">Demostraciones en vivo destacadas</div>
-        <!-- REVISAR: titular: chat primero (Marlene) -->
         <h2>Pru&eacute;belo antes de comprarlo</h2>
-        <!-- REVISAR: párrafo: chat primero, llamada después (Marlene) -->
         <p>Empiece por el chat: elija un oficio y converse con nuestro asistente de IA en su sitio de demostraci&oacute;n, sin llamar por tel&eacute;fono. Luego llame a la l&iacute;nea de demostraci&oacute;n para escuchar a la misma clase de recepcionista con IA que podemos configurar para cualquier negocio local. El sitio y el chatbot est&aacute;n en ingl&eacute;s.</p>
-        <!-- REVISAR: nota: reserva (redacción aprobada: Google Calendar booking or a structured callback; your office confirms), IA y grabación (Marlene) -->
-        <p class="fine">Pruebe agendar una visita o un estimado de prueba. La reserva funciona con Google Calendar o con una devoluci&oacute;n de llamada estructurada; su oficina confirma. Si llama, hablar&aacute; con un asistente automatizado de IA y la llamada se graba. Los sitios de demostraci&oacute;n son de empresas ficticias.</p>
+        <p class="fine">Pruebe agendar una visita o un estimado de prueba. La reserva funciona con Google Calendar. Agenda citas en su Google Calendar. Si llama, hablar&aacute; con un asistente automatizado de IA y la llamada se graba. Los sitios de demostraci&oacute;n son de empresas ficticias.</p>
       </div>
       <div class="demo-actions demo-lines">
         <div class="demo-line">
           <span class="demo-trade">HVAC (aire acondicionado)</span>
           <a class="demo-site-link demo-chat" href="https://rosco1203.github.io/demo-hvac/" target="_blank" rel="noopener" aria-label="Chatear con nuestro asistente de IA en el sitio de demostraci&oacute;n de HVAC (aire acondicionado) (se abre en una pesta&ntilde;a nueva)">Chatee con nuestro asistente de IA (en ingl&eacute;s) &rarr;</a>
-          <!-- REVISAR: botón y etiqueta "O llame…" (Marlene) -->
           <span class="demo-or">O llame a la l&iacute;nea de demostraci&oacute;n:</span>
           <a class="demo-phone" href="tel:+12089340280" aria-label="Llamar a la línea de demostración de HVAC (aire acondicionado) al (208) 934-0280">(208) 934-0280</a>
         </div>
@@ -581,7 +578,7 @@
 
   <section id="about">
     <h2>Sobre RoMar Digital</h2>
-    <p class="sub">Una agencia digital con sede en Fort Lauderdale, Florida, que atiende clientes en todo EE. UU., enfocada en resultados prácticos para negocios locales y en crecimiento.</p> <!-- REVISAR: Marlene -->
+    <p class="sub">Una agencia digital con sede en Fort Lauderdale, Florida, que atiende clientes en todo EE. UU., enfocada en resultados prácticos para negocios locales y en crecimiento.</p>
     <div class="two-col">
       <div>
         <div class="detail-block">
@@ -590,18 +587,18 @@
         </div>
         <div class="detail-block">
           <h3>En qué nos enfocamos</h3>
-          <p>Nuestro trabajo se concentra en unas pocas áreas de alto impacto: agentes de voz con IA que contestan las llamadas perdidas de negocios locales (con demostraciones en vivo para HVAC, plomería, remodelación, electricidad, taller mecánico y salón de belleza), sitios web y chatbots de IA que convierten visitantes en citas y trabajos agendados, la generación y gestión de reseñas para mantener sólidos y confiables los perfiles de Google, y marketing en redes sociales que lo mantiene visible.</p>
+          <p>Nuestro trabajo se concentra en unas pocas áreas de alto impacto: agentes de voz con IA que contestan las llamadas perdidas de negocios locales (con demostraciones en vivo para HVAC, plomería, remodelación, electricidad, taller mecánico y salón de belleza), sitios web y chatbots de IA que convierten visitantes en citas agendadas en su Google Calendar, la generación y gestión de reseñas para mantener sólidos y confiables los perfiles de Google, y marketing en redes sociales que lo mantiene visible.</p>
         </div>
       </div>
       <div>
         <div class="detail-block">
           <h3>Cómo trabajamos</h3>
-          <p>Empezamos con un piloto claro. La configuración es sencilla, los precios son transparentes y medimos los resultados en llamadas atendidas, trabajos agendados y reseñas obtenidas. El servicio continuo incluye monitoreo, alertas de consumo excedente y atención directa.</p>
+          <p>Empezamos con un piloto claro. La configuración es sencilla, los precios son transparentes y medimos los resultados en llamadas atendidas, citas agendadas en su Google Calendar y reseñas obtenidas. El servicio continuo incluye monitoreo, alertas de consumo excedente y atención directa.</p>
         </div>
         <div class="detail-block">
           <h3>Ubicación y horario</h3>
-          <p><strong>Fort Lauderdale, Florida</strong> &middot; Atendemos clientes en todo EE. UU.</p> <!-- REVISAR: Marlene -->
-          <p>Nuestra recepcionista de IA contesta sus llamadas de día o de noche, incluidas las de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</p> <!-- REVISAR: Marlene -->
+          <p><strong>Fort Lauderdale, Florida</strong> &middot; Atendemos clientes en todo EE. UU.</p>
+          <p>Nuestra recepcionista de IA contesta las llamadas de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</p>
         </div>
       </div>
     </div>
@@ -623,7 +620,7 @@
       </div>
       <div class="card">
         <h3>Voz con IA y automatización</h3>
-        <p>Agentes de voz que contestan en inglés o español las llamadas fuera de horario y las que su equipo no alcanza a atender, agendan trabajos y escalan las solicitudes urgentes.</p>
+        <p>Agentes de voz que contestan en inglés o español las llamadas fuera de horario y las que su equipo no alcanza a atender, agendan citas en su Google Calendar y escalan las solicitudes urgentes.</p>
         <div class="card-links"><a href="#voice-receptionist">Plan de la recepcionista de voz &rarr;</a><a href="#bundles">Paquetes combinados &rarr;</a><a href="#pay-annually">Pago anual &rarr;</a></div>
       </div>
       <div class="card">
@@ -716,9 +713,8 @@
     <div class="grid">
       <div class="card" id="voice-receptionist">
         <h3>Recepcionista de voz con IA (AI Voice Receptionist)</h3>
-        <p>Pensada para pequeños negocios locales, con demostraciones en vivo para HVAC, plomería, remodelación, electricidad, taller mecánico y salón de belleza. Un agente de voz con IA que contesta llamadas en inglés o español, agenda trabajos en su calendario o en Jobber y maneja las transferencias urgentes. Incluye 500 minutos facturables al mes, $0.30/min después de eso, y alertas de consumo al 75%, 90% y 100%.</p>
+        <p>Pensada para pequeños negocios locales, con demostraciones en vivo para HVAC, plomería, remodelación, electricidad, taller mecánico y salón de belleza. Un agente de voz con IA que contesta llamadas en inglés o español, agenda citas en su Google Calendar y maneja las transferencias urgentes. Incluye 500 minutos facturables al mes, $0.30/min después de eso, y alertas de consumo al 75%, 90% y 100%.</p>
         <div class="price">$499 <span>configuración</span> + $599 <span>/mes</span></div>
-        <!-- REVISAR: Marlene -->
         <p style="font-size:0.8rem; margin-bottom:12px;">$499 al pagar (solo la configuración), más impuestos. Su cuota mensual de $599 comienza el día en que su recepcionista entra en servicio. El consumo excedente se factura aparte.</p>
         <a class="cta" href="https://buy.stripe.com/cNiaEZfH063C5uFbwS8og0j">Seleccionar</a>
       </div>
@@ -762,7 +758,7 @@
         <ul>
           <li>Hasta 10 páginas: 6 de servicios y 3 de áreas de servicio</li>
           <li>Diseño adaptado a su negocio</li>
-          <li>Citas: formulario para solicitar una visita, más el enlace de su Google Calendar, Jobber o Housecall Pro si usted usa alguno</li>
+          <li>Citas: formulario para solicitar una visita, más el enlace de su Google Calendar si usted usa uno</li>
           <li>SEO local completo en cada página, marcado de negocio local (schema) y configuración de Search Console</li>
           <li>Sección de reseñas seleccionadas (usted aprueba cada una)</li>
           <li>Revisión de accesibilidad para uso con teclado y contraste de colores</li>
@@ -857,7 +853,6 @@
         <h3>Voz + Chat Pro (Voice + Chat Pro)</h3>
         <p class="for">Conteste cada llamada y cada chat</p>
         <div class="price">$798 <span>pago único de configuración</span><small>+ $748 <span>/mes</span></small></div>
-        <!-- REVISAR: Marlene -->
         <p class="turn">$985 al pagar, más impuestos: $798 de configuración + $187 del primer mes de Chat Pro. La parte de voz de su cuota mensual comienza el día en que su recepcionista entra en servicio, y después son $748 al mes.</p>
         <p class="turn">Recepcionista de voz con IA y Chat Pro</p>
         <ul>
@@ -884,7 +879,6 @@
         <h3>Atención Integral (Full Front Desk)</h3>
         <p class="for">Teléfono, chat y sitio web trabajando juntos</p>
         <div class="price">$2,297 <span>pago único de configuración</span><small>+ $847 <span>/mes</span></small></div>
-        <!-- REVISAR: Marlene -->
         <p class="turn">$2,597 al pagar, más impuestos: $2,297 de configuración + $300 del primer mes de sitio web y chat. La parte de voz de su cuota mensual comienza el día en que su recepcionista entra en servicio, y después son $847 al mes.</p>
         <p class="turn">Recepcionista de voz con IA, Chat Pro y Sitio Pro</p>
         <ul>
@@ -904,7 +898,6 @@
         <p class="for">Conteste el teléfono y cada reseña</p>
         <p class="bundle-save">Ahorre $99/mes frente a comprar cada uno por separado</p>
         <div class="price">$499 <span>pago único de configuración</span><small>+ $899 <span>/mes</span></small></div>
-        <!-- REVISAR: Marlene -->
         <p class="turn">$858 al pagar, más impuestos: $499 de configuración + $359 del primer mes de Reseñas. La parte de voz de su cuota mensual comienza el día en que su recepcionista entra en servicio, y después son $899 al mes.</p>
         <p class="turn">Recepcionista de voz con IA y Reseñas Estándar</p>
         <ul>
@@ -915,7 +908,6 @@
         <a class="cta" href="https://buy.stripe.com/14AcN7fH0ajS1epeJ48og0r">Comenzar</a>
       </div>
     </div>
-    <!-- REVISAR: Marlene -->
     <p class="pkg-note">Al pagar se cobra la configuración más el primer mes de cualquier parte de Reseñas, Chat o sitio web. En los paquetes con voz, la cuota mensual de voz comienza el día en que su recepcionista entra en servicio. El consumo excedente de voz se factura aparte. Los precios de los paquetes son más impuestos. Mes a mes después de un primer periodo de 30 días. Usted es dueño de su dominio, su contenido y el código del sitio entregado. Puede agregar reseñas a cualquier paquete a las tarifas estándar de reseñas que aparecen abajo.</p>
     <p class="prepay-line">Pague anualmente: 12 meses al precio de 10. <a href="#pay-annually">Ver opciones anuales</a></p>
   </div>
@@ -923,7 +915,7 @@
   <div class="plan-group" id="annual-prepay">
     <div class="prepay-box" id="pay-annually" style="margin-top:0">
       <h3>Pague anualmente: 12 meses al precio de 10</h3>
-      <p class="prepay-intro">Pague un año completo por adelantado mediante transferencia bancaria ACH y obtenga dos meses gratis.</p>
+      <p class="prepay-intro">Pague un año completo por adelantado mediante transferencia bancaria ACH: paga 10 meses y recibe 12.</p>
       <div class="prepay-list">
         <div class="prepay-item">
           <div><div class="pp-name">Recepcionista de voz con IA</div><div class="pp-price">$5,990 <span>/año</span></div><div class="pp-setup">+ $499 de configuración al pagar (no se exonera)</div></div>
@@ -957,35 +949,35 @@
     <div class="team-grid">
       <div class="team-card">
         <a href="../team/maya-chen.html" target="_blank" rel="noopener">
-          <img src="../assets/team/maya-chen.jpg" alt="Maya Chen">
+          <img src="../assets/team/maya-chen.jpg" alt="Maya Chen" loading="lazy" decoding="async">
           <h3>Maya Chen</h3>
         </a>
         <p>Estratega de marketing</p>
       </div>
       <div class="team-card">
         <a href="../team/aisha-thompson.html" target="_blank" rel="noopener">
-          <img src="../assets/team/aisha-thompson.jpg" alt="Aisha Thompson">
+          <img src="../assets/team/aisha-thompson.jpg" alt="Aisha Thompson" loading="lazy" decoding="async">
           <h3>Aisha Thompson</h3>
         </a>
         <p>Líder de redes sociales</p>
       </div>
       <div class="team-card">
         <a href="../team/marcus-rivera.html" target="_blank" rel="noopener">
-          <img src="../assets/team/marcus-rivera.jpg" alt="Marcus Rivera">
+          <img src="../assets/team/marcus-rivera.jpg" alt="Marcus Rivera" loading="lazy" decoding="async">
           <h3>Marcus Rivera</h3>
         </a>
         <p>Líder de finanzas</p>
       </div>
       <div class="team-card">
         <a href="../team/elena-brooks.html" target="_blank" rel="noopener">
-          <img src="../assets/team/elena-brooks.jpg" alt="Elena Brooks">
+          <img src="../assets/team/elena-brooks.jpg" alt="Elena Brooks" loading="lazy" decoding="async">
           <h3>Elena Brooks</h3>
         </a>
         <p>Analista de investigación</p>
       </div>
       <div class="team-card">
         <a href="../team/jordan-hale.html" target="_blank" rel="noopener">
-          <img src="../assets/team/jordan-hale.jpg" alt="Jordan Hale">
+          <img src="../assets/team/jordan-hale.jpg" alt="Jordan Hale" loading="lazy" decoding="async">
           <h3>Jordan Hale</h3>
         </a>
         <p>Especialista en generación de clientes potenciales</p>
@@ -1001,10 +993,10 @@
       <div class="contact-info">
         <p>Complete el formulario y le responderemos por teléfono o correo electrónico, en inglés o en español. ¿Prefiere hablar ahora? Comuníquese directamente:</p>
         <ul class="contact-lines">
-          <li><strong>Llámenos de día o de noche:</strong> <a href="tel:+17542903402">(754) 290-3402</a><span class="note-247">Nuestra recepcionista de IA contesta sus llamadas de día o de noche, incluidas las de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</span></li> <!-- REVISAR: Marlene -->
-          <li>Línea de oficina: <a href="tel:+15615686032">(561) 568-6032</a></li>
+          <li><strong>Llame a nuestra oficina:</strong> <a href="tel:+15615686032">(561) 568-6032</a></li>
+          <li><strong>Escuche nuestra recepcionista de IA (demostración):</strong> <a href="tel:+17542903402">(754) 290-3402</a><span class="note-247">Nuestra recepcionista de IA contesta las llamadas de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</span></li>
           <li>Correo electrónico: <a href="mailto:rosco@romar-digital.com">rosco@romar-digital.com</a></li>
-          <li>Fort Lauderdale, Florida &middot; Atendemos clientes en todo EE. UU.</li> <!-- REVISAR: Marlene -->
+          <li>Fort Lauderdale, Florida &middot; Atendemos clientes en todo EE. UU.</li>
         </ul>
       </div>
       <form class="contact-form" id="contact-form" novalidate data-endpoint="https://romar-track1-tools.onrender.com/contact" data-lang="es" aria-describedby="contact-status">
@@ -1053,11 +1045,11 @@
   </section>
 
   <footer>
-    <p class="footer-contact footer-247"><span><a href="tel:+17542903402">Llame de día o de noche: (754) 290-3402</a></span> · <span><a href="mailto:rosco@romar-digital.com">rosco@romar-digital.com</a></span></p> <!-- REVISAR: Marlene -->
-    <p class="footer-247-note">Nuestra recepcionista de IA contesta sus llamadas de día o de noche, incluidas las de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</p> <!-- REVISAR: Marlene -->
-    <p class="footer-contact"><span>Línea de oficina: <a href="tel:+15615686032">(561) 568-6032</a></span></p>
-    <p>© 2026 RoMar Digital. Todos los derechos reservados. · Fort Lauderdale, Florida · Atendemos clientes en todo EE. UU.</p> <!-- REVISAR: Marlene -->
-    <p class="footer-legal">RoMar Digital LLC, Miramar, FL</p> <!-- REVISAR: Marlene -->
+    <p class="footer-contact footer-247"><span><a href="tel:+15615686032">Llame a nuestra oficina: (561) 568-6032</a></span> · <span><a href="mailto:rosco@romar-digital.com">rosco@romar-digital.com</a></span></p>
+    <p class="footer-contact"><span><a href="tel:+17542903402">Escuche nuestra recepcionista de IA (demostración): (754) 290-3402</a></span></p>
+    <p class="footer-247-note">Nuestra recepcionista de IA contesta las llamadas de fuera de horario y de desborde. Nuestro equipo da seguimiento en horario laboral.</p>
+    <p>© 2026 RoMar Digital. Todos los derechos reservados. · Fort Lauderdale, Florida · Atendemos clientes en todo EE. UU.</p>
+    <p class="footer-legal">RoMar Digital LLC, Miramar, FL</p>
     <p><a href="privacidad.html">Política de privacidad</a> · <a href="../privacy.html" hreflang="en" lang="en">Privacy Policy (English)</a></p>
   </footer>
 
@@ -1129,7 +1121,7 @@
       }
       function show(kind, html) { status.className = 'contact-status ' + kind; status.innerHTML = html; }
       function fallback(msg) {
-        show('bad', msg + ' <a href="' + mailtoHref() + '">' + t.emailInstead + '</a> ' + t.orCall + ' <a href="tel:+17542903402">(754) 290-3402</a>.');
+        show('bad', msg + ' <a href="' + mailtoHref() + '">' + t.emailInstead + '</a> ' + t.orCall + ' <a href="tel:+15615686032">(561) 568-6032</a>.');
       }
 
       form.addEventListener('submit', function (e) {
@@ -1141,6 +1133,8 @@
           category: val('category'), services: services(), language: val('language'), message: val('message'),
           website: form.elements['website'].value, elapsed_ms: Date.now() - started
         };
+        /* T3: ad source (utm_*, fbclid, landing path) kept by assets/site-events.js */
+        try { var src = window.RoMarSource ? window.RoMarSource() : {}; for (var k in src) { if (Object.prototype.hasOwnProperty.call(src, k)) payload[k] = src[k]; } } catch (err) {}
         btn.disabled = true; var label = btn.textContent; btn.textContent = t.sending;
         var ctl = typeof AbortController === 'function' ? new AbortController() : null;
         var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 15000);
@@ -1169,36 +1163,7 @@
       });
     })();
   </script>
-  <script>
-    /* Google Ads and Meta Pixel Lead events: tel: and Stripe checkout link clicks. Never blocks navigation; no form data or personal data is sent. */
-    (function () {
-      var AW = 'AW-18583509735/';
-      var DEMO = ['+12089340280', '+17542540902', '+17869816843', '+17727580270', '+19549458223', '+17868402907'];
-      var OFFICE = '+15615686032';
-      var AI_LINE = '+17542903402'; /* RoMar AI receptionist line: counted as a phone click with the office-tap conversion */
-      document.addEventListener('click', function (e) {
-        try {
-          var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"], a[href^="https://buy.stripe.com/"]') : null;
-          if (!a) return;
-          var h = a.getAttribute('href') || '';
-          var lead = false;
-          if (h.indexOf('tel:') === 0) {
-            var n = h.slice(4);
-            if (DEMO.indexOf(n) > -1) {
-              if (window.gtag) gtag('event', 'conversion', { send_to: AW + 'v2Z9CMnemLsdEOe1p51F' });
-              lead = true;
-            } else if (n === OFFICE || n === AI_LINE) {
-              if (window.gtag) gtag('event', 'conversion', { send_to: AW + 'z1YUCMzemLsdEOe1p51F' });
-              lead = true;
-            }
-          } else {
-            if (window.gtag) gtag('event', 'conversion', { send_to: AW + '6lshCM_emLsdEOe1p51F' });
-            lead = true;
-          }
-          if (lead && window.fbq) fbq('track', 'Lead');
-        } catch (err) {}
-      });
-    })();
-  </script>
+  <!-- Site events (Meta Pixel event split, T1) and ad source capture (T3). -->
+  <script src="../assets/site-events.js" data-google-ads="on"></script>
 </body>
 </html>
