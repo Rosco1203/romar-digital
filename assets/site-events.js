@@ -6,6 +6,10 @@
  *   the six demo lines ...................... DemoCall (custom), not Lead
  *   https://buy.stripe.com/ checkout link ... CheckoutClick (custom), not Lead
  *   a "Book a call" control [data-book-call]  BookCallClick (custom), not Lead
+ *   any demo-line tel: link ................. DemoLineClick (custom) with {line, phone}, in addition to
+ *                                             DemoCall, and never Lead. A link can also carry
+ *                                             data-demo-line="<line name>"; a tel: link with that
+ *                                             attribute counts as a demo line unless it is the office line.
  *   Form success fires Lead in the page's own form script, once per successful submit.
  *
  * Google Ads (AW-18583509735) click conversions run only when this tag has data-google-ads="on"
@@ -23,6 +27,18 @@
   var OFFICE = '+15615686032';
   var AI_LINE = '+17542903402'; /* RoMar AI receptionist line: a demo, so DemoCall, not Lead */
   var DEMO = ['+12089340280', '+17542540902', '+17869816843', '+17727580270', '+19549458223', '+17868402907'];
+  var DEMO_NAMES = {
+    '+17542903402': 'ai_receptionist_demo',
+    '+12089340280': 'hvac_demo',
+    '+17542540902': 'plumbing_demo',
+    '+17869816843': 'home_improvement_demo',
+    '+17727580270': 'electrical_demo',
+    '+19549458223': 'auto_repair_demo',
+    '+17868402907': 'salon_demo'
+  };
+  function demoLineClick(line, phone) {
+    try { if (window.fbq) window.fbq('trackCustom', 'DemoLineClick', { line: line, phone: phone }); } catch (e) {}
+  }
 
   function meta(standard, name) {
     try { if (window.fbq) { if (standard) window.fbq('track', name); else window.fbq('trackCustom', name); } } catch (e) {}
@@ -39,10 +55,13 @@
       if (a.hasAttribute('data-book-call')) { meta(false, 'BookCallClick'); return; }
       var h = a.getAttribute('href') || '';
       if (h.indexOf('tel:') === 0) {
-        var n = h.slice(4);
-        if (n === OFFICE) { ads('z1YUCMzemLsdEOe1p51F'); meta(true, 'Lead'); }
-        else if (n === AI_LINE) { ads('z1YUCMzemLsdEOe1p51F'); meta(false, 'DemoCall'); }
-        else if (DEMO.indexOf(n) > -1) { ads('v2Z9CMnemLsdEOe1p51F'); meta(false, 'DemoCall'); }
+        var n = h.slice(4).replace(/[^\d+]/g, '');
+        if (n === OFFICE) { ads('z1YUCMzemLsdEOe1p51F'); meta(true, 'Lead'); return; }
+        var isDemo = false;
+        if (n === AI_LINE) { ads('z1YUCMzemLsdEOe1p51F'); meta(false, 'DemoCall'); isDemo = true; }
+        else if (DEMO.indexOf(n) > -1) { ads('v2Z9CMnemLsdEOe1p51F'); meta(false, 'DemoCall'); isDemo = true; }
+        else if (a.hasAttribute('data-demo-line')) { isDemo = true; }
+        if (isDemo) demoLineClick(a.getAttribute('data-demo-line') || DEMO_NAMES[n] || 'demo_line', n);
       } else {
         ads('6lshCM_emLsdEOe1p51F'); meta(false, 'CheckoutClick');
       }
