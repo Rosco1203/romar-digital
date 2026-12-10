@@ -2,14 +2,12 @@
  *
  * T1, Meta Pixel 984952230972026 event split (fires only if the page already loaded the pixel):
  *   office line tel:+15615686032 ............ Lead
- *   AI receptionist demo line +17542903402 .. DemoCall (custom), not Lead
- *   the six demo lines ...................... DemoCall (custom), not Lead
+ *   AI receptionist demo line +17542903402 .. DemoLineClick (custom) with {line, phone}, not Lead
+ *   the six demo lines ...................... DemoLineClick (custom) with {line, phone}, not Lead
  *   https://buy.stripe.com/ checkout link ... CheckoutClick (custom), not Lead
  *   a "Book a call" control [data-book-call]  BookCallClick (custom), not Lead
- *   any demo-line tel: link ................. DemoLineClick (custom) with {line, phone}, in addition to
- *                                             DemoCall, and never Lead. A link can also carry
- *                                             data-demo-line="<line name>"; a tel: link with that
- *                                             attribute counts as a demo line unless it is the office line.
+ *   A link can also carry data-demo-line="<line name>"; a tel: link with that
+ *   attribute counts as a demo line unless it is the office line.
  *   Form success fires Lead in the page's own form script, once per successful submit.
  *
  * Google Ads (AW-18583509735) click conversions run only when this tag has data-google-ads="on"
@@ -25,7 +23,7 @@
   var ADS = !!(me && me.getAttribute('data-google-ads') === 'on');
   var AW = 'AW-18583509735/';
   var OFFICE = '+15615686032';
-  var AI_LINE = '+17542903402'; /* RoMar AI receptionist line: a demo, so DemoCall, not Lead */
+  var AI_LINE = '+17542903402'; /* RoMar AI receptionist line: a demo, so DemoLineClick, not Lead */
   var DEMO = ['+12089340280', '+17542540902', '+17869816843', '+17727580270', '+19549458223', '+17868402907'];
   var DEMO_NAMES = {
     '+17542903402': 'ai_receptionist_demo',
@@ -58,8 +56,8 @@
         var n = h.slice(4).replace(/[^\d+]/g, '');
         if (n === OFFICE) { ads('z1YUCMzemLsdEOe1p51F'); meta(true, 'Lead'); return; }
         var isDemo = false;
-        if (n === AI_LINE) { ads('z1YUCMzemLsdEOe1p51F'); meta(false, 'DemoCall'); isDemo = true; }
-        else if (DEMO.indexOf(n) > -1) { ads('v2Z9CMnemLsdEOe1p51F'); meta(false, 'DemoCall'); isDemo = true; }
+        if (n === AI_LINE) { ads('z1YUCMzemLsdEOe1p51F'); isDemo = true; }
+        else if (DEMO.indexOf(n) > -1) { ads('v2Z9CMnemLsdEOe1p51F'); isDemo = true; }
         else if (a.hasAttribute('data-demo-line')) { isDemo = true; }
         if (isDemo) demoLineClick(a.getAttribute('data-demo-line') || DEMO_NAMES[n] || 'demo_line', n);
       } else {
